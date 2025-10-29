@@ -99,6 +99,26 @@ ax.set_title("Time Series of Second Order Plant with Feedback Linearization Cont
 plt.savefig("images/time_series_with_control.png")
 ```
 
+This example sets up a second-order plant with a feedback linearization controller and simulates its response to a constant reference input. Below is the block diagram of the system:
+
+```plantuml
+@startuml "Block Diagram"
+!theme plain
+skinparam linetype ortho
+
+rectangle Constant
+rectangle FeedbackLinearizationController
+rectangle SecondOrderPlant
+
+circle "out" as out
+
+Constant -r-> FeedbackLinearizationController : r
+out -l-> FeedbackLinearizationController : y, y'
+FeedbackLinearizationController -r-> SecondOrderPlant : v
+SecondOrderPlant -r-> out: "y, y'"
+@enduml
+```
+
 ## 🏗️ Architecture
 
 The package is organized into several key components:
