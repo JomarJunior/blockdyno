@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "blockdyno"
+version = "0.1.0"
+description = "Continuous-time block-graph simulator with algebraic-loop support (SciPy-enabled)."
+authors = [{name = "Jomar Junior", email = "jomarjunior@poli.ufrj.br"}]
+license = { text = "MIT"}
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "numpy>=2.3",
+    "scipy>=1.16",
+    "matplotlib>=3.10"
+]
+
+[tool.poetry]
+packages=[
+    { include = "blockdyno", from = "src" }
+]
