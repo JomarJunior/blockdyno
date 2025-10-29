@@ -20,7 +20,45 @@ A powerful Python package for simulating non-linear continuous-time systems usin
 Requires Python 3.13 or higher.
 
 ```bash
-pip install blockdyno
+pip install blockdyno # NOT YET PUBLISHED
+```
+
+While the package is not yet published on PyPI, you can install it directly from the source code by cloning the repository and running:
+
+### Clone the repository
+
+```bash
+git clone https://github.com/JomarJunior/blockdyno.git
+```
+
+### Navigate to the project directory
+
+```bash
+cd blockdyno
+```
+
+### Create the virtual environment
+
+```bash
+python -m venv .venv
+```
+
+### Activate the virtual environment
+
+```bash
+source .venv/bin/activate  # On Windows use .venv\Scripts\activate
+```
+
+### Install poetry for dependency management
+
+```bash
+pip install poetry
+```
+
+### Install the package dependencies
+
+```bash
+poetry install
 ```
 
 ## 📋 Dependencies
